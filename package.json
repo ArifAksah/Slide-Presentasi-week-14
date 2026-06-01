@@ -1,0 +1,1 @@
+{"name":"slide-presentasi-week-14","version":"1.0.0","description":"Slide Presentasi Week 14","scripts":{"dev":"npx serve -p 3000","build":"echo 'Static site - no build required'"},"private":true}
